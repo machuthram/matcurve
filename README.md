@@ -25,6 +25,12 @@ This example is entirely synthetic. The tool uses ordinary least-squares fitting
 
 Method reference: [Jönköping University, Applied Mechanics — Material properties and the tensile test](https://mechanics.ju.se/SolidMechanics/MaterialProperties.html).
 
+Additional reading: Danielli et al., *Procedia Structural Integrity* 56 (2024), 82–89, section 2.3, [open article](https://iris.cnr.it/retrieve/947de1dc-39ed-4754-90e0-d8a656a9b71e/Danielli%202024%20-%20structural%20integrity%20procedia.pdf#page=4). General elastic-slope and offset method only, no research data reproduced.
+
+## Privacy and reproducibility
+
+Only synthetic demonstration inputs and explicitly attributed public factors are included. Never commit private datasets, university lab material, credentials or personal exports. The repository uses an explicit four-file allowlist in .gitignore to reduce accidental data commits. Review any new path before allowing it (Git ignores are not a security boundary). Use input files locally; the app makes no network requests and retains no inputs after reload.
+
 ## Development
 
 The HTML is self-contained with the CSS, calculations and interface embedded in one file. Run `node --test test.mjs` (Node.js 18+). No dependencies are required. The content security policy blocks network connections. External citation links are opened only when clicked.
